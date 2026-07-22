@@ -1,0 +1,14 @@
+[project]
+name = "fraud-triage-with-llm"
+version = "0.1.0"
+description = "Hands-on tutorial: build an LLM-powered app locally with structured outputs and tool calling (Ollama + qwen2.5)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ollama>=0.6.2",
+    "pydantic>=2.0",
+    "pytest>=9.1.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
